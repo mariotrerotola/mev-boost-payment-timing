@@ -15,7 +15,7 @@ Inputs are read from `data/`, outputs are written to `results/`.
 | `exchange/` | Gain from exchange data, by feature group, volatility and horizon (PH13, PH19-PH22, PH28) |
 | `bids/` | Bid benchmark and models with the bids (PH1, PH14-PH17, PH23-PH25, PH30-PH33) |
 | `checks/` | Payments against the chain, relay clocks and coverage, reviews (PH26, PH29, PH33, PH34) |
-| `figures/` | Figure 1 (`paper/gain.pdf`) |
+| `figures/` | Figure 1 (`paper/gain.pdf`) and its daily summary for the notebook |
 
 PH numbers refer to `PREREGISTRATION.md`. The usage line at the top of most scripts gives arguments and outputs.
 

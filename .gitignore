@@ -1,13 +1,16 @@
-# Only code and instructions are versioned.
+# Only code, instructions, the notebook and its small result files are versioned.
+# The result files under results/ were added with `git add -f`.
 /*
 !/.gitignore
 !/README.md
 !/requirements.txt
 !/src/
+!/notebooks/
 !/data/
 /data/*
 !/data/proc/
 /data/proc/*
 !/data/proc/bids_live_days.txt
 __pycache__/
+.ipynb_checkpoints/
 .DS_Store

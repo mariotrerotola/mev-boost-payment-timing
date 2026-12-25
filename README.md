@@ -4,7 +4,10 @@ Code for the paper by Mario Trerotola and Mimmo Parente (Università degli Studi
 We measure how much exchange data improve a forecast of the MEV-Boost proposer payment as the slot
 approaches, with and without the bids, on one year of open data (December 1, 2025 to November 30, 2026).
 
-The data are not in this repository. All sources are public and need no account or key.
+**Results at a glance:** [`notebooks/results.ipynb`](notebooks/results.ipynb) rebuilds Table 1, Figure 1 and some of the main numbers
+from the small result files in `results/`. It needs no download and runs in a few seconds.
+
+The raw data are not in this repository. All sources are public and need no account or key.
 The code is described in [`src/README.md`](src/README.md).
 
 ## Setup
