@@ -31,7 +31,9 @@ Run every command from the main folder of the repository.
 | Beacon blocks | Xatu, `canonical_beacon_block` | Block-timing check |
 | Execution logs | Xatu, `canonical_execution_logs` | DEX prices (exploratory) |
 
-Please follow the terms of each source.
+Please follow the terms of each source. Xatu data are under CC BY 4.0 and the Relayscan bid archive is under CC0.
+Binance data are under CC BY-NC-SA 4.0 and additional
+[terms](https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md) that exclude most commercial uses.
 
 ## Download
 
@@ -90,3 +92,11 @@ for d in 0 12 60; do python src/main/run_experiments.py 2025-12-01 2026-11-30 --
 
 `--noP` leaves out the proposer address, as in the paper. Results go to `results/noP/`.
 The other analyses have their usage line at the top of each script.
+
+## License
+
+- **Code**, including the code in the notebook: [MIT](LICENSE).
+- **Result files** in `results/`, and the tables and figures in the notebook: [CC BY-NC-SA 4.0](results/LICENSE.md),
+  because they are computed in part from Binance data.
+
+The raw data are not included and keep the licenses of their sources.
