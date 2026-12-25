@@ -1,0 +1,13 @@
+# Only code and instructions are versioned.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/src/
+!/data/
+/data/*
+!/data/proc/
+/data/proc/*
+!/data/proc/bids_live_days.txt
+__pycache__/
+.DS_Store
